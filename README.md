@@ -83,3 +83,8 @@ Um dos principais requisitos era pelo menos ter 20 consultas em SQL em três ní
 | 17 | Avançada | `CREATE TRIGGER` | Baixa o estoque dos ingredientes automaticamente quando um pedido é feito e um produto é vendido |
 | 18 | Avançada | `CREATE PROCEDURE` | Mostra os pedidos de um cliente com o total de cada um |
 
+## 🛠️ Tecnologias
+ 
+- **BR Modelo Web** (Criação do modelo MER)
+- **MySQL Workbench** (execução do script e geração do diagrama)
+
