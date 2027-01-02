@@ -14,7 +14,7 @@ A confeitaria produz e vende bolos, doces e salgados. O banco de dados controla:
  
 A ideia central é ligar **receitas, estoque e vendas!**
 
-## Modelagem 👩🏻‍💻
+## Modelagem 👩🏻‍💻 (Todos os modelos e o script estão na pasta Modelagens)
 
 ### Modelo conceitual (MER)
 
